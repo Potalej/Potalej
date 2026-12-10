@@ -4,8 +4,10 @@
 
 <p align="left">Mestrando em Matemática Aplicada no IME-USP. Mexo com umas coisas divertidas.</p>
 
-- 🪐 Simulação de Problema de N-Corpos gravitacional;
-- 🚀 Métodos numéricos em dinâmica conservativa;
+- 🪐 Problema de N-Corpos gravitacional;
+- 🌳 Métodos hierárquicos para cálculo de forças;
+- 🚀 Integradores geométricos e simpléticos;
+- 💻 Computação paralela;
 - 🧐 O que mais der na telha.
 
 <h3 align="left">👨‍💻 Tecnologias que uso</h3>
